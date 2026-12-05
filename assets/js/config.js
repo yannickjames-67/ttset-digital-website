@@ -16,10 +16,10 @@
 
 window.SITE_CONFIG = {
   /* ---------- Agency details ---------- */
-  agencyName: 'TTSET Digital',
-  email: 'info@ttsetglobal.com',             // REPLACE if needed
+  agencyName: 'YJSTUDIO™',
+  email: 'ndoumbejames81@gmail.com',             // REPLACE if needed
   // Telephone is optional. Leave '' to hide it everywhere.
-  // Example format: '+237 6XX XXX XXX' (display) and '+2376XXXXXXXX' (link).
+  // Example format: '+237 656412130' (display) and '+2376XXXXXXXX' (link).
   phoneDisplay: '',
   phoneLink: '',
   location: 'Douala, Cameroon',
@@ -65,7 +65,7 @@ window.SITE_CONFIG = {
      REPLACE 'YOUR_FORM_ID' with your Formspree form ID.
      Example: 'https://formspree.io/f/xyzabcde'
      A Formspree form ID is NOT a secret — it is safe in frontend code. */
-  formspreeEndpoint: 'https://formspree.io/f/YOUR_FORM_ID',
+  formspreeEndpoint: 'https://formspree.io/f/mvkropjl',
 
   /* ---------- Tracking debug panel ----------
      true  = show a small panel listing every dataLayer event (for demos).
