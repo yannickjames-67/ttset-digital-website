@@ -46,7 +46,7 @@ window.SITE_CONFIG = {
      REPLACE 'GTM-XXXXXXX' with your container ID (Admin > Container ID).
      The GA4 measurement ID (G-XXXXXXXXXX) is NOT entered here — it is
      configured inside GTM (Google tag). See GA4-GTM-GUIDE.md. */
-  gtmId: 'GTM-XXXXXXX',
+  gtmId: 'GTM-MM8XPJM2',
 
   /* Consent mode:
      'basic'    = GTM (and therefore GA4) is NOT loaded until the visitor
