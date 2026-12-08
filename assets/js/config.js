@@ -21,7 +21,7 @@ window.SITE_CONFIG = {
   // Telephone is optional. Leave '' to hide it everywhere.
   // Example format: '+237 656412130' (display) and '+2376XXXXXXXX' (link).
   phoneDisplay: '',
-  phoneLink: '',
+  phoneLink: '656412130',
   location: 'Douala, Cameroon',
   // Optional map link. Set to '' to hide the "Open in Google Maps" button.
   mapUrl: 'https://www.google.com/maps/search/?api=1&query=Douala%2C%20Cameroon',

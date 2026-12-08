@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" fill="none">
+  <!-- Backdrop -->
+  <rect x="30" y="25" width="340" height="250" rx="30" fill="var(--illustration-bg, #edf7ff)"/>
+  <circle cx="80" cy="70" r="30" fill="var(--illustration-primary-light, #d6ecff)"/>
+  <circle cx="330" cy="220" r="22" fill="var(--illustration-primary-mid, #acd8ff)" opacity="0.6"/>
+  <line x1="45" y1="262" x2="355" y2="262" stroke="var(--illustration-secondary, #cbd5e1)" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Analytics Dashboard Board -->
+  <g transform="translate(65, 55)">
+    <!-- Main Big Screen -->
+    <rect x="0" y="0" width="175" height="185" rx="14" fill="var(--illustration-white, #ffffff)" stroke="var(--illustration-secondary-mid, #94a3b8)" stroke-width="2.5"/>
+    <path d="M0 10 C0 4.5 4.5 0 10 0 H165 C170.5 0 175 4.5 175 10 V24 H0 V10 Z" fill="var(--illustration-primary-light, #d6ecff)"/>
+    <circle cx="14" cy="12" r="3" fill="var(--illustration-primary, #066fd1)"/>
+    <circle cx="24" cy="12" r="3" fill="var(--illustration-primary-mid, #acd8ff)"/>
+
+    <!-- Bar Chart Widget -->
+    <rect x="14" y="36" width="68" height="60" rx="6" fill="var(--illustration-bg, #edf7ff)"/>
+    <!-- Bars -->
+    <rect x="22" y="70" width="8" height="20" rx="2" fill="var(--illustration-primary-mid, #acd8ff)"/>
+    <rect x="34" y="58" width="8" height="32" rx="2" fill="var(--illustration-primary, #066fd1)"/>
+    <rect x="46" y="64" width="8" height="26" rx="2" fill="var(--illustration-primary-mid, #acd8ff)"/>
+    <rect x="58" y="48" width="8" height="42" rx="2" fill="var(--color-success-500, #2fb344)"/>
+
+    <!-- Donut Chart Widget -->
+    <rect x="92" y="36" width="68" height="60" rx="6" fill="var(--illustration-bg, #edf7ff)"/>
+    <circle cx="126" cy="66" r="18" fill="none" stroke="var(--illustration-primary-mid, #acd8ff)" stroke-width="6"/>
+    <circle cx="126" cy="66" r="18" fill="none" stroke="var(--illustration-primary, #066fd1)" stroke-width="6" stroke-dasharray="40 70"/>
+
+    <!-- Big Area Trend Line Widget -->
+    <rect x="14" y="106" width="146" height="64" rx="6" fill="var(--illustration-bg, #edf7ff)"/>
+    <!-- Trend area -->
+    <path d="M22 152 L45 136 L75 142 L105 124 L135 128 L152 114 V160 H22 Z" fill="var(--illustration-primary-light, #d6ecff)" opacity="0.6"/>
+    <path d="M22 152 L45 136 L75 142 L105 124 L135 128 L152 114" stroke="var(--illustration-primary, #066fd1)" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="152" cy="114" r="3.5" fill="var(--illustration-primary, #066fd1)"/>
+  </g>
+
+  <!-- Data Analyst Character -->
+  <g transform="translate(265, 95)">
+    <!-- Legs -->
+    <rect x="18" y="98" width="12" height="70" rx="4" fill="var(--illustration-dark-accent, #334155)"/>
+    <rect x="36" y="98" width="12" height="70" rx="4" fill="var(--illustration-dark-accent, #334155)"/>
+    <path d="M14 166 H32 C34 166 35 168 35 170 V172 H14 V166 Z" fill="var(--illustration-primary, #066fd1)"/>
+    <path d="M32 166 H50 C52 166 53 168 53 170 V172 H32 V166 Z" fill="var(--illustration-primary, #066fd1)"/>
+
+    <!-- Torso -->
+    <rect x="12" y="44" width="42" height="56" rx="8" fill="var(--illustration-primary, #066fd1)"/>
+    <rect x="27" y="36" width="12" height="10" fill="var(--illustration-skin, #f3c4a4)"/>
+    <!-- Head -->
+    <circle cx="33" cy="24" r="14" fill="var(--illustration-skin, #f3c4a4)"/>
+    <!-- Hair -->
+    <path d="M20 22 C20 12 26 8 38 8 C46 8 48 14 48 20 C44 20 40 18 36 18 C30 18 24 22 20 22 Z" fill="var(--illustration-dark-accent, #334155)"/>
+
+    <!-- Left Arm pointing at trend line -->
+    <path d="M12 52 L-10 60 L-26 56" stroke="var(--illustration-primary, #066fd1)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="-26" cy="56" r="4" fill="var(--illustration-skin, #f3c4a4)"/>
+
+    <!-- Right Arm -->
+    <path d="M54 52 L64 74 L60 88" stroke="var(--illustration-primary, #066fd1)" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Accent floaters -->
+  <polygon points="45,130 51,142 39,142" fill="var(--illustration-primary, #066fd1)"/>
+  <circle cx="330" cy="70" r="4" fill="var(--illustration-primary, #066fd1)"/>
+</svg>
